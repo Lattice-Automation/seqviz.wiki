@@ -28,7 +28,14 @@ const {
 - NCBI accession number (`string`)
 - BioBrick accession number (`string`)
 - sequence string supports `{atcguyrwskmdvhbxnATCGUYRWSKMDVHBXN}` (`string`)
-- HTML file input (`FileList` or `File`)
+- HTML file input (`FileList` or `File`):
+  - FASTA format (.seq, .fa, .fas, .fasta)
+  - GENBANK format (.gb, .gbk, .genbank, .ape)
+  - SNAPGENE format (.dna)
+  - JBEI format
+  - SBOL 1.0 and SBOL 2.0 formats
+  - Benchling format
+  - BioBricks
 - part `object` of the form:
 
 ```json
