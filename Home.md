@@ -1,13 +1,13 @@
 This package aims to provide basic sequence viewing in a simple, open-source way, for use anywhere that supports running `javascript`. It currently provides:
 
 - **Imports**: For formats that can be displayed by this viewer see viewer options [part input](https://github.com/Lattice-Automation/seqviz#part-)
-- **Circular Plasmid viewer** (`viewer = circular`):
+- **Circular Plasmid viewer** ([`viewer = circular`](https://github.com/Lattice-Automation/seqviz#viewer)):
 
   - Shows annotations with names and colors
   - Shows name of sequence
   - Shows base pair length of sequence
 
-- **Linear Sequence viewer** (`viewer = linear`):
+- **Linear Sequence viewer** ([`viewer = linear`](https://github.com/Lattice-Automation/seqviz#viewer)):
 
   - Shows annotations with names and colors
   - Shows sequence and complement nucleotide bases
