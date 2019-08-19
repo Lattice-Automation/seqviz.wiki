@@ -40,6 +40,8 @@ Webpack will consolidate the library into a single browser-ready minified script
 
 You can see the results in `/dist` labeled as <!-- pkg-file(cmd:) -->`seqviz.min.js`<!-- /pkg-file -->
 
+During the build process, Create React App may complain if you have some of the Javascript requirements used by demos installed globally or in some other place accessible to the demo code. Simply follow the Create React App instructions and create a `.env` file in the demo root folder and add `SKIP_PREFLIGHT_CHECK=true`.
+
 ## `execXML`
 
 This script is used to propagate information to the `.md` files. It is included in the `npm run build` script but you can run it separately with `node execXML.js ${file}`.
