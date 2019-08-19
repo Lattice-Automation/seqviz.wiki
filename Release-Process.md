@@ -1,6 +1,8 @@
 # Summary
 Our release process is assisted by scripts in the `package.json`. Release consists of bumping the version number, building the minified script, and deploying the minified script to [AWS S3](https://console.aws.amazon.com) which will serve our package through Cloudfront to `cdn.latticeautomation.com`.
 
+You may want to read the `[Running in Development](https://github.com/Lattice-Automation/seqviz/wiki/Running-in-Development-Mode)` wiki-page first if you haven't already.
+
 ## Example Deployment
 ```
 ~/seqviz#master$
@@ -62,7 +64,7 @@ The `preid` field works the same for the `release:premajor`, `release:preminor`,
 11.  Check [AWS S3](https://s3.console.aws.amazon.com/s3/buckets/lattice-cdn-s3/libs/seqviz/?region=us-east-1&tab=overview) for a new folder with the new minified file in it
 12.  Check propagation status of the `cdn.latticeautomation.com` [Cloudfront Distribution](https://console.aws.amazon.com/cloudfront/home?region=us-east-1).
 14.  Once propagation is finished check that you can access the new version via `https://cdn.latticeautomation.com/libs/seqviz/$version/seqviz.min.js`
-13. Merge changes and tags from `master` back into `develop`.
+13. Merge changes and tags from `master` back into `develop` so that the next deploy doesn't run into merge conflicts.
 
 # Release Script
 The `npm run release` command does 8 things:
