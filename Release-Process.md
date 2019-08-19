@@ -3,6 +3,8 @@ Our release process is assisted by scripts in the `package.json`. Release consis
 
 You may want to read the [Running in Development](https://github.com/Lattice-Automation/seqviz/wiki/Running-in-Development-Mode) wiki-page first if you haven't already.
 
+The deployment steps assumes that you have command-line access to the `seqviz` GitHub Repo. If you haven't already, consider [setting up an SSH key for GitHub](https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and then make sure that your relevant `git remote` uses the SSH url (starts with `git@`) rather than the `https` route.
+
 ## Example Deployment
 ```
 ~/seqviz#master$
