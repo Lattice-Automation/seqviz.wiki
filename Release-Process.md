@@ -1,7 +1,7 @@
 # Summary
 Our release process is assisted by scripts in the `package.json`. Release consists of bumping the version number, building the minified script, and deploying the minified script to [AWS S3](https://console.aws.amazon.com) which will serve our package through Cloudfront to `cdn.latticeautomation.com`.
 
-You may want to read the `[Running in Development](https://github.com/Lattice-Automation/seqviz/wiki/Running-in-Development-Mode)` wiki-page first if you haven't already.
+You may want to read the [Running in Development](https://github.com/Lattice-Automation/seqviz/wiki/Running-in-Development-Mode) wiki-page first if you haven't already.
 
 ## Example Deployment
 ```
